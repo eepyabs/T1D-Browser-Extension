@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Type 1 Diabetes Updates",
+  "description": "Search for recent updates on Type 1 Diabetes from various sources.",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/blood.png"
+  },
+  "icons": {
+    "16": "icons/blood.png",
+    "48": "icons/blood.png",
+    "128": "icons/blood.png"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://newsapi.org/*"
+  ]
+}
+  
